@@ -552,6 +552,23 @@ body:has(#tab-contact.active) .fab-contact{display:none}
 @media(max-width:640px){.lv-lb .lv-prev{left:6px;top:auto;bottom:14px;transform:none}.lv-lb .lv-next{right:6px;top:auto;bottom:14px;transform:none}}
 @media(prefers-reduced-motion:reduce){.lv-ph img{transition:none}}
 </style>
+<style id="sponsor-top-css">
+.sponsor-top{position:relative;z-index:2;background:linear-gradient(90deg,#2B0714 0%,#5C1029 50%,#2B0714 100%);border-bottom:2px solid #B9893F;color:#FDF6E8}
+.sponsor-top-in{max-width:1180px;margin:0 auto;padding:10px clamp(14px,4vw,44px);display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,26px);flex-wrap:wrap}
+.sponsor-top img{height:70px;width:auto;display:block;flex:none;filter:brightness(1.3) saturate(1.1)}
+.sponsor-top .st-label{font-size:.7rem;letter-spacing:.32em;font-weight:700;color:#E4C983;text-transform:uppercase;border-right:1px solid rgba(228,201,131,.45);padding-right:clamp(12px,2.4vw,26px)}
+.sponsor-top .st-name{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,2vw,1.5rem);font-weight:600;color:#FFF7E3;line-height:1.2}
+.sponsor-top .st-rep{font-size:.98rem;color:#E9D6BE}
+@media(max-width:700px){
+  .sponsor-top-in{justify-content:flex-start;gap:12px;padding-top:9px;padding-bottom:9px}
+  .sponsor-top img{height:56px}
+  .sponsor-top .st-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .sponsor-top .st-label{border:0;padding:0;font-size:.62rem;letter-spacing:.28em}
+  .sponsor-top .st-name{font-size:1rem}
+  .sponsor-top .st-rep{font-size:.82rem}
+}
+@media(min-width:701px){.sponsor-top .st-txt{display:contents}}
+</style>
 <style id="stand-css">
 .lv-gal2{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
 .lv-gal2 .lv-ph{height:auto}
@@ -749,6 +766,17 @@ body:has(#tab-contact.active) .cart-fab{bottom:calc(18px + env(safe-area-inset-b
 </div>
 
 <!-- ============ MAIN ============ -->
+<div class="sponsor-top" id="sponsorTop">
+  <div class="sponsor-top-in">
+    <img src="poze/sponsor-tohani-logo.png" alt="Tohani România – Vinuri de creație" width="640" height="378" decoding="async">
+    <div class="st-txt">
+      <span class="st-label">Sponsor</span>
+      <span class="st-name">Domeniile Viticole Tohani, Prahova</span>
+      <span class="st-rep">Reprezentant: Mândru Virgil</span>
+    </div>
+  </div>
+</div>
+
 <main class="app-main" id="app-main">
 <!-- ============================================================ -->
 <!-- TAB: ACASĂ -->
